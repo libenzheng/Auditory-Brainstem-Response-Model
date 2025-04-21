@@ -36,7 +36,7 @@ def generate_ABR(import_path = 'data/'):
     _file = df_files['filename'].to_list()[0]
     _save_list = generate_ABR_from_spike_data(_file)
     _save_name = 'generated_ABR/'+_file
-    os.makedirs('generated_ABR/',exist_ok=True) 
+    os.makedirs('generated_ABR/',exist_ok=True)
     with open(_save_name, 'wb') as fp:
         pickle.dump(_save_list, fp) # added a seed
     print('Saved data: '+_save_name)
