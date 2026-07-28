@@ -3,7 +3,8 @@
 A computational model for synthesizing auditory auditory brainstem response (ABR) by simulating auditory brainstem neural circutiry with a spiking neuronal network model 
 
 ## Authors
-- [Ben-Zheng Li](https://github.com/libenzheng) @ [Klug lab](https://www.kluglab.org/)
+- [Ben-Zheng Li](https://github.com/libenzheng)
+- [Klug lab](https://www.kluglab.org/)
 
 ## Prerequisites
 
@@ -31,9 +32,8 @@ A computational model for synthesizing auditory auditory brainstem response (ABR
 
 ## Citation
 
-Li, Ben-Zheng, Shani Poleg, Matthew Ridenour, Daniel Tollin, Tim Lei, and Achim Klug. "Computational model for synthesizing auditory brainstem responses to assess neuronal alterations in aging and autistic animal models." bioRxiv (2024): 2024-08.
-doi: https://doi.org/10.1101/2024.08.04.606499
-
+Li, Ben-Zheng, Shani Poleg, Matthew Ridenour, Daniel Tollin, Tim Lei, and Achim Klug. "Computational model for synthesizing auditory brainstem responses to assess neuronal alterations in aging and autistic animal models." Journal of the Association for Research in Otolaryngology (2026): 1-14.
+DOI: https://doi.org/10.1007/s10162-026-01060-0
 
 ## License
 
